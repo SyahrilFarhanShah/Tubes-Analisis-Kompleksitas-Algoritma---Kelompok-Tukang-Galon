@@ -26,7 +26,7 @@ Penjelasan singkat + potongan kode/pseudocode.
 Penjelasan singkat + potongan kode/pseudocode. Sebutkan **base case** dan **recursive case**.
 
 ### 4.3 Alasan Pemilihan
-Kenapa algoritma ini cocok untuk studi kasus kalian?
+Quick Sort dipilih karena memiliki kompleksitas waktu rata-rata Theta(n log n) yang efisien untuk mengurutkan ribuan catatan transaksi secara in-place tanpa memerlukan alokasi array tambahan sebesar O(n) seperti pada Merge Sort. Karakteristik dataset ecommerce yang berjumlah 3.500 baris acak dengan tingkat keunikan nilai Sales tinggi (2.377 nilai unik) sangat mendukung pembagian partisi yang seimbang sehingga algoritma bekerja optimal pada kasus rata-ratanya. Selain itu, sifat alami Quick Sort yang berbasis rekursi menjadikannya ideal untuk membandingkan overhead manajemen call stack pada versi rekursif terhadap penggunaan explicit stack pada versi iteratif.
 
 ## 5. Cara Menjalankan Aplikasi
 ```bash

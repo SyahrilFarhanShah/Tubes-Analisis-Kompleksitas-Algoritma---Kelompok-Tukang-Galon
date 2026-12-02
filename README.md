@@ -7,11 +7,13 @@
 Pengelola toko online membutuhkan fitur pengurutan ribuan catatan transaksi penjualan dari nilai tertinggi ke terendah (descending) maupun sebaliknya (ascending) untuk mengevaluasi performa penjualan produk tanpa menggunakan fungsi sort()/sorted() bawaan dengan Quick Sort Iteratif vs Rekursif
 
 ## 2. Anggota Kelompok
-|      NIM    |     Nama Lengkap    | Kontribusi |
-|108082500022 |Ferdinan Hoyono      |---|
-|108082500028 |Keren Samuel Saapang |---|
-|108082500002 |Riyan Dwi Cahyadi    |---|
-|108082530004 |Syahril Farhan Shah  |---|
+
+|       NIM    | Nama Lengkap          | Kontribusi |
+| --- | --- | --- |
+| 108082500022 | Ferdinan Hoyono       | - |
+| 108082500028 | Keren Samuel Saapang  | - |
+| 108082500002 | Riyan Dwi Cahyadi     | - |
+| 108082530004 | Syahril Farhan Shah   | - |
 
 ## 3. Deskripsi Studi Kasus
 Kami akan membangun aplikasi berbasis web yang mengimplementasikan algoritma Quick Sort versi iteratif dan rekursif secara manual untuk mengurutkan 3.500 data transaksi e-commerce berdasarkan nilai penjualan (Sales) secara ascending maupun descending. Melalui antarmuka aplikasi, pengguna dapat memilih variasi ukuran masukan ($n$), menjalankan pengurutan tanpa fungsi sort() bawaan, serta melihat tabel hasil dan waktu eksekusi murni (running time) masing-masing algoritma dalam milidetik. Program ini bertujuan memvalidasi kesesuaian antara analisis kompleksitas asimtotik di atas kertas dengan performa empiris kedua versi algoritma pada dataset nyata.

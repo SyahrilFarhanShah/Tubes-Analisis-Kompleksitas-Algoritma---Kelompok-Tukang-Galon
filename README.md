@@ -1,10 +1,10 @@
-# Pengelola toko online membutuhkan fitur pengurutan ribuan catatan transaksi penjualan dari nilai tertinggi ke terendah (descending) maupun sebaliknya (ascending) untuk mengevaluasi performa penjualan produk tanpa menggunakan fungsi sort()/sorted() bawaan dengan Quick Sort Iteratif vs Rekursif
+# Mengurutkan Data Penjualan (Sales) Transaksi E-Commerce Tertinggi dengan Quick Sort Iteratif vs Rekursif
 
 > Tugas Besar Analisis Kompleksitas Algoritma · Kelas SS1SE-08-REG-01 · Gasal 2025/2026
 > Nomor studi kasus (Bank Referensi Tubes): 10. Quick Sort
 
 ## 1. Judul
-Pengelola toko online membutuhkan fitur pengurutan ribuan catatan transaksi penjualan dari nilai tertinggi ke terendah (descending) maupun sebaliknya (ascending) untuk mengevaluasi performa penjualan produk tanpa menggunakan fungsi sort()/sorted() bawaan dengan Quick Sort Iteratif vs Rekursif
+Mengurutkan Data Penjualan (Sales) Transaksi E-Commerce Tertinggi dengan Quick Sort Iteratif vs Rekursif
 
 ## 2. Anggota Kelompok
 

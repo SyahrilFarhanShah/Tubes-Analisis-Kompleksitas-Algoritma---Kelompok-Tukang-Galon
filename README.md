@@ -31,8 +31,8 @@ Quick Sort dipilih karena memiliki kompleksitas waktu rata-rata Theta(n log n) y
 ## 5. Cara Menjalankan Aplikasi
 ```bash
 # contoh untuk HTML/JS murni
-git clone https://github.com/[username]/[nama-repo].git
-cd [nama-repo]/src
+git clone https://github.com/SyahrilFarhanShah/Tubes-Analisis-Kompleksitas-Algoritma---Kelompok-Tukang-Galon.git
+cd Tubes-Analisis-Kompleksitas-Algoritma---Kelompok-Tukang-Galon/src
 # buka index.html di browser (atau pakai ekstensi Live Server di VS Code)
 ```
 Tuliskan juga kebutuhan instalasi jika memakai Flask, Django, Node.js, dan lain-lain.

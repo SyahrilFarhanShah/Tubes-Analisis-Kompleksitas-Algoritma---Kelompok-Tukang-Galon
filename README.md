@@ -48,7 +48,11 @@ Simpan gambar di folder `screenshots/`, lalu tampilkan:
 
 | n (ukuran masukan) | Iteratif (ms) | Rekursif (ms) |
 |---|---|---|
-| | | |
+| 100 | 0.0030 | 0.0040 |
+| 500 | 0.0130 | 0.0100 |
+| 1000 | 0.0200 | 0.0200 |
+| 2000 | 0.0680 | 0.0760 |
+| 3500 | 0.2310 | 0.1660 |
 
 Jelaskan cara mengukur: fungsi yang dipakai (misalnya `performance.now()` / `time.perf_counter()`), berapa kali diulang, dan bahwa yang diukur **hanya proses algoritma**, bukan tampilan.
 
